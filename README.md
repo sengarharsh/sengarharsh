@@ -63,7 +63,7 @@ Interested in building scalable systems, distributed architectures, and intellig
 
 **Full Stack Developer Intern | Alesa.ai**
 
-`March 2026 – Present` | Remote
+`March 2026 – May 2026` | London, UK - Remote
 
 - Developed backend services using Java 21, Spring Boot, and Supabase.
 - Built AI-powered resume analysis workflows using Groq AI and Apache PDFBox.
