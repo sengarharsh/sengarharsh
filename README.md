@@ -4,7 +4,7 @@
 
 Currently working at **Melvault Software Solutions**, building enterprise applications using Java 21, Spring Boot, Spring WebFlux, React.js, and PostgreSQL.
 
-Also contributing to AI-powered applications and backend services at **Alesa.ai**.
+Also contributed and developed AI applications and backend services at **Alesa.ai**.
 
 Interested in building scalable systems, distributed architectures, and intelligent applications.
 
